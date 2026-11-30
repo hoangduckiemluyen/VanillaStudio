@@ -4,17 +4,6 @@
     flex-direction:     row;
 }
 
-.vanilla .textbox>.overlay {
-    position:           fixed;
-    top:                0;
-    left:               0;
-    right:              0;
-    bottom:             0;
-    display:            none;
-    z-index:            var(--vanilla_ZIndex-Hidden);
-    background-color:   var(--vanilla_Color-Overlay);
-}
-
 .vanilla .textbox>.input {
     flex:               1;
     flex-direction:     row;

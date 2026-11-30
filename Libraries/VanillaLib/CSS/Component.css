@@ -11,6 +11,13 @@
     background-color:   var(--vanilla_Color-Overlay);
 }
 
+.vanilla .component                     .list       { overflow: hidden; }
+.vanilla .component.scroll                          { overflow: hidden; }
+.vanilla .component.scroll              .list       { overflow-y: scroll; }
+.vanilla .component.scroll.horizontal   .list       { overflow-x: scroll; }
+.vanilla .component.scroll.vertical     .list       { overflow-y: scroll; }
+.vanilla .component.scroll              .list .item { flex-shrink: 0;}
+
 .vanilla .component .button {
 
     cursor:             pointer;

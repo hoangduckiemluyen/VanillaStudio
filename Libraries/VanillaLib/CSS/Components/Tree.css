@@ -1,23 +1,23 @@
-.vanilla .tree                                      { --vanilla_Spacing-Gutter: 0px }
-.vanilla .tree.gutter-1                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-1); }
-.vanilla .tree.gutter-2                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-2); }
-.vanilla .tree.gutter-3                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-3); }
-.vanilla .tree.gutter-4                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-4); }
-.vanilla .tree.gutter-5                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-5); }
-.vanilla .tree.gutter-6                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-6); }
+.vanilla .component.tree                                      { --vanilla_Spacing-Gutter: 0px }
+.vanilla .component.tree.gutter-1                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-1); }
+.vanilla .component.tree.gutter-2                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-2); }
+.vanilla .component.tree.gutter-3                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-3); }
+.vanilla .component.tree.gutter-4                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-4); }
+.vanilla .component.tree.gutter-5                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-5); }
+.vanilla .component.tree.gutter-6                             { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-6); }
 
-.vanilla .tree .list .list { 
+.vanilla .component.tree .list .list { 
     display:        none; 
     padding:        calc(var(--vanilla_Spacing-Gutter) / 2);
 }
 
-.vanilla .tree > .list > .item .item { 
+.vanilla .component.tree > .list > .item .item { 
     padding:        calc(var(--vanilla_Spacing-Gutter) / 2);
     padding-left:   20px; 
 }
 
 /* button */
-.vanilla .tree > .list > .item .button {
+.vanilla .component.tree > .list > .item .button {
 
     flex-direction:     row;
     align-items:        center;
@@ -29,15 +29,10 @@
     padding:            var(--vanilla_Spacing-2) var(--vanilla_Spacing-4);
 }
 
-
-.vanilla .tree.scroll                               { overflow-y: scroll; overflow-x: hidden; }
-.vanilla .tree.scroll .item                         { flex-shrink: 0; }
-.vanilla .tree.scroll .button                       { flex-shrink: 0; }
-
-.vanilla .tree .button.file                         { border-radius:        var(--vanilla_BorderRadius-Default); }
-.vanilla .tree .button.file:hover                   { border-color:         var(--vanilla_Color-Hover); }
-.vanilla .tree .button.file.actived                 { border-color:         var(--vanilla_Color-Actived); }
-.vanilla .tree .button.folder                       { border-radius:        0; }
-.vanilla .tree .button.folder:hover                 { border-bottom-color:  var(--vanilla_Color-Hover); }
-.vanilla .tree .button.folder.actived               { border-bottom-color:  var(--vanilla_Color-Actived); }
-.vanilla .tree .button.folder.actived ~ .list       { display: flex; }
+.vanilla .component.tree .button.file                         { border-radius:        var(--vanilla_BorderRadius-Default); }
+.vanilla .component.tree .button.file:hover                   { border-color:         var(--vanilla_Color-Hover); }
+.vanilla .component.tree .button.file.actived                 { border-color:         var(--vanilla_Color-Actived); }
+.vanilla .component.tree .button.folder                       { border-radius:        0; }
+.vanilla .component.tree .button.folder:hover                 { border-bottom-color:  var(--vanilla_Color-Hover); }
+.vanilla .component.tree .button.folder.actived               { border-bottom-color:  var(--vanilla_Color-Actived); }
+.vanilla .component.tree .button.folder.actived ~ .list       { display: flex; }

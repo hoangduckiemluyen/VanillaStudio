@@ -49,7 +49,7 @@
 
 /* --- Scroll ---------------------------------------------------------- */
 .vanilla .container:has(> .list)                                                            { overflow: visible; }
-.vanilla .container                                         > .list                         { overflow: hidden; }
+.vanilla .container                                         > .list                         { overflow: hidden; flex-shrink: 0; }
 .vanilla .container:has(> .list).horizontal.wrap.scroll     > .list                         { overflow-y: auto; }
 .vanilla .container:has(> .list).vertical.wrap.scroll       > .list                         { overflow-x: auto; }
 .vanilla .container:has(> .list).horizontal.scroll          > .list                         { overflow-x: auto; }

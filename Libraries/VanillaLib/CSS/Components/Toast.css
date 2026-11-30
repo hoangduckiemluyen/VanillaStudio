@@ -1,25 +1,25 @@
-.vanilla .toast {
+.vanilla .component.toasts {
     position:           fixed;
     top:                var(--vanilla_GutterSize);
     right:              var(--vanilla_GutterSize);
     z-index:            var(--vanilla_ZIndex-Actived);
 }
 
-.vanilla .toast > .list {
+.vanilla .component.toasts > .list {
     margin:             calc(var(--vanilla_GutterSize) / -1);
 }
 
-.vanilla .toast > .list > .item {
+.vanilla .component.toasts > .list > .item {
     padding: var(--vanilla_GutterSize);
 }
 
-.vanilla .toast .content {
+.vanilla .component.toasts .toast {
 
     position:           relative;
     flex-direction:     row;
     align-items:        center;
     overflow:           hidden;
-    padding:            var(--vanilla_Spacing-4);
+    padding:            var(--vanilla_Spacing-3);
     border:             var(--vanilla_Border-Default);
     border-color:       var(--vanilla_Color-Border);
     border-radius:      var(--vanilla_BorderRadius-Default);
@@ -27,7 +27,7 @@
     background-color:   var(--vanilla_Color-Background);
 }
 
-.vanilla .toast .content > .progress {
+.vanilla .component.toasts .toast > .progress {
 
     left:               0;
     bottom:             0;
@@ -37,9 +37,9 @@
     height:             var(--vanilla_ToastProgress-Height);
 }
 
-.vanilla .toast .content > .progress.actived { width: 100%; }
+.vanilla .component.toasts .toast > .progress.actived { width: 100%; }
 
-.vanilla .toast .content > .status {
+.vanilla .component.toasts .toast > .status {
 
     width:              var(--vanilla_ToastStatus-Width);
     aspect-ratio:       1/1;
@@ -47,37 +47,29 @@
     margin-right:       var(--vanilla_Spacing-4);
 }
 
-.vanilla .toast .content > .message {
+.vanilla .component.toasts .toast > .message {
 
     flex:           1;
-    font-size:      var(--vanilla_FontSize-Default);
-    font-weight:    var(--vanilla_FontWeight-2);
+    font-size:      var(--vanilla_FontSize-s);
+    font-weight:    var(--vanilla_FontWeight-1);
 }
 
-.vanilla .toast .content > .close {
+.vanilla .component.toasts .toast > .close {
 
-    aspect-ratio:       1/1;
-    align-items:        center;
-    justify-content:    center;
-    user-select:        none;
-    cursor:             pointer;
     padding:            0 var(--vanilla_Spacing-4);
     color:              var(--vanilla_Color-Text);
     font-weight:        var(--vanilla_FontWeight-3);
-    border:             var(--vanilla_Border-Default);
-    border-color:       var(--vanilla_Color-Border);
-    border-radius:      var(--vanilla_BorderRadius-Default);
     margin-left:        var(--vanilla_Spacing-4);
 }
 
-.vanilla .toast .content:hover,
-.vanilla .toast .content > .close:hover { border-color: var(--vanilla_Color-Hover); }
+.vanilla .component.toasts .toast:hover,
+.vanilla .component.toasts .toast > .close:hover { border-color: var(--vanilla_Color-Hover); }
 
-.vanilla .toast .content.completed > .progress  { background-color: var(--vanilla_Color-Completed); }
-.vanilla .toast .content.completed > .status    { background-color: var(--vanilla_Color-Completed); }
-.vanilla .toast .content.alert > .progress      { background-color: var(--vanilla_Color-Alert); }
-.vanilla .toast .content.alert > .status        { background-color: var(--vanilla_Color-Alert); }
-.vanilla .toast .content.danger > .progress     { background-color: var(--vanilla_Color-Danger); }
-.vanilla .toast .content.danger > .status       { background-color: var(--vanilla_Color-Danger); }
-.vanilla .toast .content.info > .progress       { background-color: var(--vanilla_Color-Info); }
-.vanilla .toast .content.info > .status         { background-color: var(--vanilla_Color-Info); }
+.vanilla .component.toasts .toast.completed > .progress  { background-color: var(--vanilla_Color-Completed); }
+.vanilla .component.toasts .toast.completed > .status    { background-color: var(--vanilla_Color-Completed); }
+.vanilla .component.toasts .toast.alert > .progress      { background-color: var(--vanilla_Color-Alert); }
+.vanilla .component.toasts .toast.alert > .status        { background-color: var(--vanilla_Color-Alert); }
+.vanilla .component.toasts .toast.danger > .progress     { background-color: var(--vanilla_Color-Danger); }
+.vanilla .component.toasts .toast.danger > .status       { background-color: var(--vanilla_Color-Danger); }
+.vanilla .component.toasts .toast.info > .progress       { background-color: var(--vanilla_Color-Info); }
+.vanilla .component.toasts .toast.info > .status         { background-color: var(--vanilla_Color-Info); }

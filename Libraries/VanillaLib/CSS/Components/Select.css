@@ -1,27 +1,15 @@
-.vanilla .select { position: relative; }
+.vanilla .component.select { position: relative; }
 
-.vanilla .select > .overlay {
-    
-    position:           fixed;
-    top:                0;
-    left:               0;
-    right:              0;
-    bottom:             0;
-    display:            none;
-    z-index:            var(--vanilla_ZIndex-Hidden);
-    background-color:   var(--vanilla_Color-Overlay);
-}
-
-.vanilla .select > .button { 
+.vanilla .component.select > .button { 
     background-color:   var(--vanilla_Color-Background); 
     z-index:            var(--vanilla_ZIndex-Default);
 }
 
-.vanilla .select > .data {
+.vanilla .component.select > .data {
     display: none;
 }
 
-.vanilla .select > .dropdown {
+.vanilla .component.select > .dropdown {
 
     top:                calc(100% + var(--vanilla_Spacing-4));
     left:               0;
@@ -38,15 +26,15 @@
     background-color:   var(--vanilla_Color-Background);
 }
 
-.vanilla .select > .dropdown > .list {
+.vanilla .component.select > .dropdown > .list {
 
     overflow-y:         scroll;
 }
 
-.vanilla .select > .dropdown > .list > .item { flex-shrink: 0;}
-.vanilla .select > .dropdown > .list > .item > .button { border-radius: 0; }
+.vanilla .component.select > .dropdown > .list > .item { flex-shrink: 0;}
+.vanilla .component.select > .dropdown > .list > .item > .button { border-radius: 0; }
 
-.vanilla .select .button {
+.vanilla .component.select .button {
 
     align-items:        flex-start;
     cursor:             pointer;
@@ -55,7 +43,7 @@
     flex-shrink:        0;
 }
 
-.vanilla .select > .button {
+.vanilla .component.select > .button {
     border:             var(--vanilla_Border-Default);
     border-color:       var(--vanilla_Color-Border);
     border-radius:      var(--vanilla_BorderRadius-Default);
@@ -64,9 +52,8 @@
 
 /* option classes */
 
-.vanilla .select > .dropdown.actived                    { display: flex; }
-.vanilla .select .button:hover                           { border-bottom-color: var(--vanilla_Color-Hover); }
-.vanilla .select > .button:hover                         { border-color: var(--vanilla_Color-Hover); }
-.vanilla .select > .button.actived                       { border-color: var(--vanilla_Color-Actived); z-index: var(--vanilla_ZIndex-Actived); }
-.vanilla .select > .button.actived ~ .dropdown           { display: flex; z-index: var(--vanilla_ZIndex-Actived); }
-.vanilla .select:has(> .button.actived) > .overlay       { display: flex; z-index: var(--vanilla_ZIndex-Overlay);}
+.vanilla .component.select .button:hover                           { border-bottom-color: var(--vanilla_Color-Hover); }
+.vanilla .component.select > .button:hover                         { border-color: var(--vanilla_Color-Hover); }
+.vanilla .component.select > .button.actived                       { border-color: var(--vanilla_Color-Actived); z-index: var(--vanilla_ZIndex-Actived); }
+.vanilla .component.select > .button.actived ~ .dropdown           { display: flex; z-index: var(--vanilla_ZIndex-Actived); }
+.vanilla .component.select:has(> .button.actived) > .overlay       { display: flex; z-index: var(--vanilla_ZIndex-Overlay);}

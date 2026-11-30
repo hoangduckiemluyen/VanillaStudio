@@ -1,21 +1,23 @@
 import * as Decl from "./Declaration";
 
 const MENUS             : NodeListOf<HTMLElement> = document.querySelectorAll(".component.menu");
-const RADIO_BUTTONS     : NodeListOf<HTMLElement> = document.querySelectorAll(".radio-buttons");
-const TREES             : NodeListOf<HTMLElement> = document.querySelectorAll(".S");
-const SELECTS           : NodeListOf<HTMLElement> = document.querySelectorAll(".select");
-const TEXTBOXS          : NodeListOf<HTMLElement> = document.querySelectorAll(".textbox");
+const TREES             : NodeListOf<HTMLElement> = document.querySelectorAll(".component.tree");
+const SELECTS           : NodeListOf<HTMLElement> = document.querySelectorAll(".component.select");
+const TEXTBOXS          : NodeListOf<HTMLElement> = document.querySelectorAll(".component.textbox");
 const TABS              : NodeListOf<HTMLElement> = document.querySelectorAll(".component.tab");
-const MODALS            : NodeListOf<HTMLElement> = document.querySelectorAll(".modal");
+const TOASTS            : NodeListOf<HTMLElement> = document.querySelectorAll(".component.toasts");
+const MODALS            : NodeListOf<HTMLElement> = document.querySelectorAll(".component.modal");
+const RADIO_BUTTONS     : NodeListOf<HTMLElement> = document.querySelectorAll(".radio-buttons");
 
 // ----- Calling functions ------------------------------------------------------------------------------------------------
 MENUS.forEach           ( element => { menu             (element); });
-RADIO_BUTTONS.forEach   ( element => { radioButtons     (element); });
 TREES.forEach           ( element => { tree             (element); });
 SELECTS.forEach         ( element => { select           (element); });
 TEXTBOXS.forEach        ( element => { textbox          (element); });
 TABS.forEach            ( element => { tab              (element); });
+TOASTS.forEach          ( element => { toast            (element); });
 MODALS.forEach          ( element => { modal            (element); });
+RADIO_BUTTONS.forEach   ( element => { radioButtons     (element); });
 
 // ----- Menu ---------------------------------------------------------------------------------------------------------------
 function menu(menuElement : HTMLElement) : void {
@@ -176,13 +178,27 @@ function modal(element : HTMLElement) : void {
 }
 
 // ----- Toast ---------------------------------------------------------------------------------------------------------------
+function toast(element : HTMLElement) : void {
+    let items       : NodeListOf<HTMLElement>   = element.querySelectorAll(":scope > .list > .item")        as NodeListOf<HTMLElement>;
 
-// g_ToastItems.forEach(item => {
-//     let closeButton : HTMLButtonElement = item.querySelector(Decl.Selector.TOAST_CLOSE)      as HTMLButtonElement;
-//     let progressBar : HTMLDivElement    = item.querySelector(Decl.Selector.TOAST_PROGRESS)   as HTMLDivElement;
+    // loop items ---------------------------------------------
+    items.forEach(item=>{
+        let closeButton : HTMLButtonElement = item.querySelector(":scope .toast .close")    as HTMLButtonElement;
+        let progressBar : HTMLDivElement    = item.querySelector(":scope .toast .progress") as HTMLDivElement;
 
-    
-//     setTimeout(()=>{ progressBar.classList.add("actived"); }, 0);
-//     setTimeout(()=>{ item.remove() }, 5500);
-//     closeButton.addEventListener("click", ()=>{ item.remove(); });
-// });
+        // close button ---------------------------------------------
+        closeButton.addEventListener("click",()=>{
+            item.remove();
+        });
+
+        // auto close -----------------------------------------------
+        let second : number = 3;
+         
+        for(let i = 1; i <= second; i++) {
+            setTimeout(()=>{
+                progressBar.style.width = 100 / 3 + "px";
+                console.log("ok")
+            }, 1000);
+        }
+    });
+}
