@@ -1,0 +1,56 @@
+/* text box & number */
+
+.vanilla .textbox {
+    flex-direction:     row;
+}
+
+.vanilla .textbox>.overlay {
+    position:           fixed;
+    top:                0;
+    left:               0;
+    right:              0;
+    bottom:             0;
+    display:            none;
+    z-index:            var(--vanilla_ZIndex-Hidden);
+    background-color:   var(--vanilla_Color-Overlay);
+}
+
+.vanilla .textbox>.input {
+    flex:               1;
+    flex-direction:     row;
+    cursor:             text;
+    border:             var(--vanilla_Border-Default);
+    border-color:       var(--vanilla_Color-Border);
+    border-radius:      var(--vanilla_BorderRadius-Default);
+    padding:            var(--vanilla_Spacing-2) var(--vanilla_Spacing-4);
+    background-color:   var(--vanilla_Color-Background);
+}
+
+.vanilla .textbox>.input>.main {
+    flex:               1;
+    border-radius:      0;
+    cursor:             text;
+    overflow:           hidden;
+    white-space:        nowrap;
+}
+
+.vanilla .textbox>.data { display: none; }
+
+/* --- option classes ------------------------------------------------------ */
+.vanilla .textbox.fill { flex: 1; }
+.vanilla .textbox.pill { border-radius: var(--vanilla_BorderRadius-Max); }
+
+
+/* --- toggle -------------------------------------------------------------- */
+.vanilla .textbox:hover>.input { border-color: var(--vanilla_Color-Hover); }
+
+.vanilla .textbox.actived>.input {
+    border-color:       var(--vanilla_Color-Actived);
+    z-index:            var(--vanilla_ZIndex-Actived);
+}
+
+.vanilla .textbox.actived>.overlay {
+    display:            flex;
+    z-index:            var(--vanilla_ZIndex-Overlay);
+}
+

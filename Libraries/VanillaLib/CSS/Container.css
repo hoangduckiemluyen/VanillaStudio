@@ -64,32 +64,32 @@
 .vanilla .container:has(> .wrapper)                         > .wrapper.fill                 { flex: 1; }
 
 /* --- Gutter ---------------------------------------------------------- */
-.vanilla .container                                                                         { --vanilla_Size-Gutter: 0px }
-.vanilla .container.gutter-1                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-1); }
-.vanilla .container.gutter-2                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-2); }
-.vanilla .container.gutter-3                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-3); }
-.vanilla .container.gutter-4                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-4); }
-.vanilla .container.gutter-5                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-5); }
-.vanilla .container.gutter-6                                                                { --vanilla_Size-Gutter: var(--vanilla_Size-6); }
+.vanilla .container                                                                         { --vanilla_Spacing-Gutter: 0px }
+.vanilla .container.gutter-1                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-1); }
+.vanilla .container.gutter-2                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-2); }
+.vanilla .container.gutter-3                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-3); }
+.vanilla .container.gutter-4                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-4); }
+.vanilla .container.gutter-5                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-5); }
+.vanilla .container.gutter-6                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-6); }
 
 /* no list */
-.vanilla .container:has(> .wrapper)                                                         { margin: calc(var(--vanilla_Size-Gutter) / -2); }
-.vanilla .container:has(> .wrapper)                         > .wrapper                      { padding: calc(var(--vanilla_Size-Gutter) / 2); }
+.vanilla .container:has(> .wrapper)                                                         { margin: calc(var(--vanilla_Spacing-Gutter) / -2); }
+.vanilla .container:has(> .wrapper)                         > .wrapper                      { padding: calc(var(--vanilla_Spacing-Gutter) / 2); }
 .vanilla .container:has(> .wrapper)                         > .list                         { display: none; }
 
 /* no wrapper */
-.vanilla .container:has(> .list)                            > .list                         { margin: calc(var(--vanilla_Size-Gutter) / -2); }
-.vanilla .container:has(> .list)                            > .list         > .item         { padding: calc(var(--vanilla_Size-Gutter) / 2); }
+.vanilla .container:has(> .list)                            > .list                         { margin: calc(var(--vanilla_Spacing-Gutter) / -2); }
+.vanilla .container:has(> .list)                            > .list         > .item         { padding: calc(var(--vanilla_Spacing-Gutter) / 2); }
 .vanilla .container:has(> .list)                            > .wrapper                      { display: none; }
 
 /* --- Other ----------------------------------------------------------------- */
 
-.vanilla .container.padding-1                                                               { padding: var(--vanilla_Size-1); }
-.vanilla .container.padding-2                                                               { padding: var(--vanilla_Size-2); }
-.vanilla .container.padding-3                                                               { padding: var(--vanilla_Size-3); }
-.vanilla .container.padding-4                                                               { padding: var(--vanilla_Size-4); }
-.vanilla .container.padding-5                                                               { padding: var(--vanilla_Size-5); }
-.vanilla .container.padding-6                                                               { padding: var(--vanilla_Size-6); }
+.vanilla .container.padding-1                                                               { padding: var(--vanilla_Spacing-1); }
+.vanilla .container.padding-2                                                               { padding: var(--vanilla_Spacing-2); }
+.vanilla .container.padding-3                                                               { padding: var(--vanilla_Spacing-3); }
+.vanilla .container.padding-4                                                               { padding: var(--vanilla_Spacing-4); }
+.vanilla .container.padding-5                                                               { padding: var(--vanilla_Spacing-5); }
+.vanilla .container.padding-6                                                               { padding: var(--vanilla_Spacing-6); }
 
 .vanilla .container.border { 
 

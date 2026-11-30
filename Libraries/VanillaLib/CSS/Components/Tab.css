@@ -2,25 +2,25 @@
 
 .vanilla .component.tab > .header                           {
 
+    flex-direction:         row;
     border-bottom:          var(--vanilla_Border-Default);
     border-color:           var(--vanilla_Color-Border);
 }
 
-.vanilla .component.tab > .header   > .list                   { flex-direction: row; }
-.vanilla .component.tab > .header   > .list > .item           { flex: 1; }
 
-.vanilla .component.tab > .header   > .list > .item > .field  {
+.vanilla .component.tab > .header > .button  {
     
+    flex:                       1;
     position:                   relative;
-    padding:                    var(--vanilla_Spacing-2) var(--vanilla_Spacing-3);
+    padding:                    var(--vanilla_Spacing-3) var(--vanilla_Spacing-4);
     border:                     var(--vanilla_Border-Default);
-    border-top-left-radius:     var(--vanilla_BorderRadius-Default);
-    border-top-right-radius:    var(--vanilla_BorderRadius-Default);
+    border-bottom-left-radius:  0;
+    border-bottom-right-radius: 0;
     border-bottom:              none;
     cursor:                     pointer;
 }
 
-.vanilla .component.tab > .header   > .list > .item > .field.actived::before {
+.vanilla .component.tab > .header > .button.actived::before {
     content:                    "";
     position:                   absolute;
     height:                     1px;
@@ -36,21 +36,21 @@
     padding-bottom:             var(--vanilla_Spacing-4);
 }
 
-.vanilla .component.tab > .body     > .list                 { flex: 1; }
 
-.vanilla .component.tab > .body     > .list > .item {
+.vanilla .component.tab > .body > .wrapper {
     display:                    none;
     flex:                       1;
 }
 
-.vanilla .component.tab > .header > .list > .item > .field.actived { border-color: var(--vanilla_Color-Border); }
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(1) > .field.actived) > .body > .list > .item:nth-child(1) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(2) > .field.actived) > .body > .list > .item:nth-child(2) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(3) > .field.actived) > .body > .list > .item:nth-child(3) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(4) > .field.actived) > .body > .list > .item:nth-child(4) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(5) > .field.actived) > .body > .list > .item:nth-child(5) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(6) > .field.actived) > .body > .list > .item:nth-child(6) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(7) > .field.actived) > .body > .list > .item:nth-child(7) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(8) > .field.actived) > .body > .list > .item:nth-child(8) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(9) > .field.actived) > .body > .list > .item:nth-child(9) { display: flex; } 
-.vanilla .component.tab:has( > .header > .list > .item:nth-child(10) > .field.actived) > .body > .list > .item:nth-child(10) { display: flex; } 
+.vanilla .component.tab > .header > .button.actived { border-color: var(--vanilla_Color-Border); }
+
+.vanilla .component.tab:has( > .header > .button:nth-child(1).actived) > .body > .wrapper:nth-child(1) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(2).actived) > .body > .wrapper:nth-child(2) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(3).actived) > .body > .wrapper:nth-child(3) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(4).actived) > .body > .wrapper:nth-child(4) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(5).actived) > .body > .wrapper:nth-child(5) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(6).actived) > .body > .wrapper:nth-child(6) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(7).actived) > .body > .wrapper:nth-child(7) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(8).actived) > .body > .wrapper:nth-child(8) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(9).actived) > .body > .wrapper:nth-child(9) { display: flex; } 
+.vanilla .component.tab:has( > .header > .button:nth-child(10).actived) > .body > .wrapper:nth-child(10) { display: flex; } 

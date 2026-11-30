@@ -44,6 +44,7 @@
 }
 
 .vanilla .select > .dropdown > .list > .item { flex-shrink: 0;}
+.vanilla .select > .dropdown > .list > .item > .button { border-radius: 0; }
 
 .vanilla .select .button {
 

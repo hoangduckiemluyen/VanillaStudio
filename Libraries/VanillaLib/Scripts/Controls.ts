@@ -1,36 +1,39 @@
 import * as Decl from "./Declaration";
 
-const MENU      : NodeListOf<HTMLElement>   = document.querySelectorAll (".component.menu");
-const RELATIONAL_FIELDS : NodeListOf<HTMLElement> = document.querySelectorAll(".relational-fields")
-// const TREE      : NodeListOf<Element>   = document.querySelectorAll (Decl.Selector.TREE);
-// const SELECT    : NodeListOf<Element>   = document.querySelectorAll (Decl.Selector.SELECT);
-// const TEXTBOX   : NodeListOf<Element>   = document.querySelectorAll (Decl.Selector.TEXTBOX);
-// const MODAL     : HTMLDivElement        = document.querySelector    (Decl.Selector.MODAL) as HTMLDivElement;
-// const TOAST     : HTMLDivElement        = document.querySelector    (Decl.Selector.TOAST) as HTMLDivElement;
+const MENUS             : NodeListOf<HTMLElement> = document.querySelectorAll(".component.menu");
+const RADIO_BUTTONS     : NodeListOf<HTMLElement> = document.querySelectorAll(".radio-buttons");
+const TREES             : NodeListOf<HTMLElement> = document.querySelectorAll(".S");
+const SELECTS           : NodeListOf<HTMLElement> = document.querySelectorAll(".select");
+const TEXTBOXS          : NodeListOf<HTMLElement> = document.querySelectorAll(".textbox");
+const TABS              : NodeListOf<HTMLElement> = document.querySelectorAll(".component.tab");
+const MODALS            : NodeListOf<HTMLElement> = document.querySelectorAll(".modal");
 
-// let g_ModalDialogs    : NodeListOf<Element>   = MODAL.querySelectorAll(Decl.Selector.MODAL_DIALOG);
-// let g_ModalOverlay    : HTMLDivElement        = MODAL.querySelector(Decl.Selector.MODAL_OVERLAY) as HTMLDivElement;
-// let g_ToastItems : NodeListOf<Element> = TOAST.querySelectorAll(Decl.Selector.TOAST_ITEM);
+// ----- Calling functions ------------------------------------------------------------------------------------------------
+MENUS.forEach           ( element => { menu             (element); });
+RADIO_BUTTONS.forEach   ( element => { radioButtons     (element); });
+TREES.forEach           ( element => { tree             (element); });
+SELECTS.forEach         ( element => { select           (element); });
+TEXTBOXS.forEach        ( element => { textbox          (element); });
+TABS.forEach            ( element => { tab              (element); });
+MODALS.forEach          ( element => { modal            (element); });
 
-MENU.forEach(element=>{menu(element)});
-RELATIONAL_FIELDS.forEach(element => { relationalFields(element); });
 // ----- Menu ---------------------------------------------------------------------------------------------------------------
 function menu(menuElement : HTMLElement) : void {
 
     const overlay : HTMLElement = menuElement.querySelector(":scope > .overlay") as HTMLElement;
-    const fields  : NodeListOf<HTMLButtonElement> = menuElement.querySelectorAll(":scope > .list > .item > .field");
+    const buttons  : NodeListOf<HTMLButtonElement> = menuElement.querySelectorAll(":scope > .list > .item > .button");
 
-    overlay.addEventListener("click", ()=>{
-        fields.forEach((field)=>{
+    overlay?.addEventListener("click", ()=>{
+        buttons.forEach((field)=>{
             field.classList.remove("actived");
         });
     });
     
-    fields.forEach((field)=>{
+    buttons.forEach((field)=>{
         field.addEventListener("click", () => {
             
             if(!field.classList.contains("actived")){
-                fields.forEach((field)=>{
+                buttons.forEach((field)=>{
                     field.classList.remove("actived");
                 });
                 field.classList.add("actived");
@@ -42,14 +45,12 @@ function menu(menuElement : HTMLElement) : void {
     });
 }
 
-// ----- Relational fields -----------------------------------------------------------------------------------------------------
-function relationalFields(containerElement : HTMLElement) : void {
-    let fields = containerElement.querySelectorAll(":scope > .list > .item > .field");
+// ----- Radio Buttons -----------------------------------------------------------------------------------------------------
+function radioButtons(containerElement : HTMLElement) : void {
+    let fields = containerElement.querySelectorAll(":scope > .list > .item > .button");
 
     fields.forEach(field => {
         field.addEventListener("click", ()=>{
-
-            
 
             if(!field.classList.contains("actived")){
                 fields.forEach(field => {
@@ -57,99 +58,122 @@ function relationalFields(containerElement : HTMLElement) : void {
                 });
                 field.classList.add("actived");
             }
-            else {
-                field.classList.remove("actived");
-            }
         });
     });
 }
 
 // ----- Tree ---------------------------------------------------------------------------------------------------------------
-// TREE.forEach(tree => {
+function tree(element : HTMLElement) : void {
+    let folders    : NodeListOf<HTMLButtonElement> = element.querySelectorAll(".button.folder");
+    let files      : NodeListOf<HTMLButtonElement> = element.querySelectorAll(".button.file");
 
-//     let fieldFolder    : NodeListOf<HTMLButtonElement> = tree.querySelectorAll(Decl.Selector.FIELD_FOLDER);
-//     let fieldFile      : NodeListOf<HTMLButtonElement> = tree.querySelectorAll(Decl.Selector.FIELD_FILE);
+    folders.forEach(folder => {
+        folder.addEventListener(Decl.Event.CLICK, ()=>{
+            if(folder.classList.contains(Decl.HTML_Class.ACTIVED)) folder.classList.remove(Decl.HTML_Class.ACTIVED); 
+            else folder.classList.add(Decl.HTML_Class.ACTIVED);
+        });
+    });
 
-//     fieldFolder.forEach(folder => {
-//         folder.addEventListener(Decl.Event.CLICK, ()=>{
-//             if(folder.classList.contains(Decl.HTML_Class.ACTIVED)) folder.classList.remove(Decl.HTML_Class.ACTIVED); 
-//             else folder.classList.add(Decl.HTML_Class.ACTIVED);
-//         });
-//     });
-
-//     fieldFile.forEach(file => {
-//         file.addEventListener(Decl.Event.CLICK, ()=>{
-//             fieldFile.forEach(file=>{
-//                 file.classList.remove(Decl.HTML_Class.ACTIVED);
-//             });
-//             file.classList.add(Decl.HTML_Class.ACTIVED);
-//         });
-//     });
-// });
-
+    files.forEach(file => {
+        file.addEventListener(Decl.Event.CLICK, ()=>{
+            files.forEach(file=>{
+                file.classList.remove(Decl.HTML_Class.ACTIVED);
+            });
+            file.classList.add(Decl.HTML_Class.ACTIVED);
+        });
+    });
+}
 
 // ----- Select ---------------------------------------------------------------------------------------------------------------
-// SELECT.forEach(select => {
+function select(element : HTMLElement) : void {
 
-//     let overlay     : HTMLDivElement                = select.querySelector(Decl.Selector.TEXTBOX_OVERLAY) as HTMLDivElement;
-//     let selected    : HTMLButtonElement             = select.querySelector(":scope > .field")   as HTMLButtonElement;
-//     let data        : HTMLInputElement              = select.querySelector(":scope > .data")    as HTMLInputElement;
-//     let option      : NodeListOf<HTMLButtonElement> = select.querySelectorAll(":scope > .dropdown .field");
+    let overlay     : HTMLElement                   = element.querySelector     (":scope > .overlay")           as HTMLElement;
+    let selected    : HTMLButtonElement             = element.querySelector     (":scope > .button")            as HTMLButtonElement;
+    let data        : HTMLInputElement              = element.querySelector     (":scope > .data")              as HTMLInputElement;
+    let options     : NodeListOf<HTMLButtonElement> = element.querySelectorAll  (":scope > .dropdown .button")  as NodeListOf<HTMLButtonElement>;
 
-//     overlay.addEventListener(Decl.Event.CLICK, ()=>{
-//         selected.classList.remove(Decl.HTML_Class.ACTIVED);
-//     });
+    // overlay ------------------------------------------
+    overlay.addEventListener(Decl.Event.CLICK, ()=>{
+        selected.classList.remove(Decl.HTML_Class.ACTIVED);
+    });
 
-//     selected.addEventListener(Decl.Event.FOCUS, (e)=>{
-//         if(selected.classList.contains(Decl.HTML_Class.ACTIVED)) selected.classList.remove(Decl.HTML_Class.ACTIVED);
-//         else selected.classList.add(Decl.HTML_Class.ACTIVED);
-//         e.preventDefault();
-//     });
+    // selected -----------------------------------------
+    selected.addEventListener("click", ()=>{
+        if(!selected.classList.contains("actived")) {
+            selected.classList.add("actived");
+        }
+        else {
+            selected.classList.remove("actived");
+        }
+    });
 
-//     selected.addEventListener(Decl.Event.FOCUS, ()=> { selected.classList.add(Decl.HTML_Class.ACTIVED); });
-//     selected.addEventListener("blur", ()=> { selected.classList.remove(Decl.HTML_Class.ACTIVED); });
-
-//     option.forEach(option => {
-//         option.addEventListener(Decl.Event.CLICK, (e)=>{
-//             selected.textContent = option.textContent;
-//             selected.classList.remove(Decl.HTML_Class.ACTIVED);
-//             data.value = option.value;
-//             e.preventDefault();
-//         });
-//     });
-// })
-
+    // option & data -----------------------------------------
+    options.forEach(option => {
+        option.addEventListener("click", ()=> {
+            data.value = option.value;
+            selected.classList.remove("actived");
+            selected.textContent = option.textContent;
+        }); 
+    });
+}
 
 // ----- Textbox ---------------------------------------------------------------------------------------------------------------
-// TEXTBOX.forEach(textbox => {
-//     let overlay     : HTMLDivElement    = textbox.querySelector(Decl.Selector.TEXTBOX_OVERLAY)       as HTMLDivElement;
-//     let input       : HTMLDivElement    = textbox.querySelector(Decl.Selector.TEXTBOX_INPUT)         as HTMLDivElement;
-//     let inputMain   : HTMLInputElement  = textbox.querySelector(Decl.Selector.TEXTBOX_INPUT_MAIN)    as HTMLInputElement;
-//     let data        : HTMLInputElement  = textbox.querySelector(Decl.Selector.TEXTBOX_DATA)          as HTMLInputElement;
+function textbox(element : HTMLElement) : void {
+    let overlay     : HTMLDivElement    = element.querySelector(":scope > .overlay")        as HTMLDivElement;
+    let input       : HTMLDivElement    = element.querySelector(":scope > .input")          as HTMLDivElement;
+    let inputMain   : HTMLInputElement  = element.querySelector(":scope > .input > .main")  as HTMLInputElement;
+    let data        : HTMLInputElement  = element.querySelector(":scope > .data")           as HTMLInputElement;
 
-//     input.addEventListener("mousedown", (e)=>{
-//         e.preventDefault();
-//         inputMain.focus();
-//     });
+    // input focus -------------------------------------------------------------------
+    input.addEventListener("mouseup", (e)=>{
+        e.preventDefault();
+        inputMain.focus();
+        element.classList.add("actived");
+    });
 
-//     data.tabIndex = -1;
-//     inputMain.addEventListener("input", ()=>{ data.value = inputMain.textContent; });
-//     inputMain.addEventListener("focus", ()=>{ input.classList.add("actived"); });
-//     inputMain.addEventListener("blur",  ()=>{ input.classList.remove("actived"); });
-// });
+    // input main --------------------------------------------------------------------
+    inputMain.addEventListener("input", ()=>{ data.value = inputMain.textContent; });
+    inputMain.addEventListener("focus", ()=>{ element.classList.add("actived"); });
+    inputMain.addEventListener("blur",  ()=>{ element.classList.remove("actived"); });
 
+    // overlay -----------------------------------------------------------------------
+    overlay.addEventListener("click", ()=>{
+        element.classList.remove("actived");
+    });
+}
+
+// ----- Tab ---------------------------------------------------------------------------------------------------------------
+function tab(element : HTMLElement) : void {
+    let headerButtons   : NodeListOf<HTMLButtonElement> = element.querySelectorAll(":scope > .header > .button")    as NodeListOf<HTMLButtonElement>;
+    let bodyWrappers    : NodeListOf<HTMLDivElement>    = element.querySelectorAll(":scope > .body > .wrapper")     as NodeListOf<HTMLDivElement>;
+    
+    headerButtons.forEach(headerButton=>{
+        headerButton.addEventListener("click", ()=>{
+            headerButtons.forEach(headerButton=>{
+                headerButton.classList.remove("actived");
+            })
+            headerButton.classList.add("actived");
+        });
+    });
+}
 
 // ----- Modal ---------------------------------------------------------------------------------------------------------------
+function modal(element : HTMLElement) : void {
+    let cancels     : NodeListOf<HTMLButtonElement>  = element.querySelectorAll(":scope .cancel")    as NodeListOf<HTMLButtonElement>;
+    let overlay     : HTMLDivElement                 = element.querySelector(":scope > .overlay")    as HTMLDivElement;
 
-// g_ModalDialogs.forEach(dialog => {
-//     let closeButton     : HTMLButtonElement = dialog.querySelector(Decl.Selector.MODAL_CLOSE)           as HTMLButtonElement;
-//     let cancelButton    : HTMLButtonElement = dialog.querySelector(Decl.Selector.MODAL_ACTION_CANCEL)   as HTMLButtonElement;
+    // cancel ------------------------------------------------------------
+    cancels.forEach(cancel => {
+        cancel.addEventListener("click", ()=>{
+            element.classList.remove("actived");
+        });
+    });
 
-//     g_ModalOverlay.addEventListener("click", ()=> { dialog.classList.remove("actived"); });
-//     closeButton.addEventListener("click", ()=> { dialog.classList.remove("actived"); });
-//     cancelButton.addEventListener("click", ()=> { dialog.classList.remove("actived"); });
-// });
-
+    // overlay ------------------------------------------------------------
+    overlay.addEventListener("click", ()=>{
+        element.classList.remove("actived");
+    });
+}
 
 // ----- Toast ---------------------------------------------------------------------------------------------------------------
 

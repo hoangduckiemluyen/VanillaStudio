@@ -11,20 +11,20 @@
     background-color:   var(--vanilla_Color-Overlay);
 }
 
-.vanilla .component .field {
+.vanilla .component .button {
 
-    white-space:        nowrap;
     cursor:             pointer;
-    flex-direction:     row;
     align-items:        center;
+    white-space:        nowrap;
+    flex-direction:     row;
     justify-content:    center;
     cursor:             pointer;
     outline:            none;
     border:             var(--vanilla_Border-Default);
     border-radius:      var(--vanilla_BorderRadius-Default);
     color:              var(--vanilla_Color-Text);
-    padding:            var(--vanilla_Size-2) var(--vanilla_Size-3);
+    padding:            var(--vanilla_Spacing-2) var(--vanilla_Spacing-3);
 }
 
-.vanilla .component .field:hover        { border-color: var(--vanilla_Color-Hover); }
-.vanilla .component .field.actived      { border-color: var(--vanilla_Color-Actived); }
+.vanilla .component .button:hover        { border-color: var(--vanilla_Color-Hover); }
+.vanilla .component .button.actived      { border-color: var(--vanilla_Color-Actived); }

@@ -2,50 +2,64 @@
 
     font-family:                var(--vanilla_FontFamily);
     font-size:                  var(--vanilla_FontSize-Default);
-    font-weight:                var(--vanilla_FontWeight-Default);
+    font-weight:                var(--vanilla_FontWeight-1);
     color:                      var(--vanilla_Color-Text);
     font-optical-sizing:        auto;
     justify-content:            center;
     font-style:                 normal;
+    user-select:                text;
+    cursor:                     text;
     font-variation-settings:    width 100;
 }
 
-.vanilla .text.nowrap { white-space: nowrap;}
+.vanilla .text.nowrap { white-space: nowrap; }
 
-.vanilla .text.h6 {
-
+.vanilla .text.title-1 {
+    user-select:        none;
+    cursor:             default;    
     font-size:          var(--vanilla_FontSize-1);
-    font-weight:        var(--vanilla_FontWeight-1);
-}
-
-.vanilla .text.h5 {
-
-    font-size:          var(--vanilla_FontSize-2);
-    font-weight:        var(--vanilla_FontWeight-2);
-}
-
-.vanilla .text.h4 {
-
-    font-size:          var(--vanilla_FontSize-3);
-    font-weight:        var(--vanilla_FontWeight-3);
-}
-
-.vanilla .text.h3 {
-
-    font-size:          var(--vanilla_FontSize-4);
     font-weight:        var(--vanilla_FontWeight-4);
+    padding:            var(--vanilla_Spacing-3) 0;
 }
 
-.vanilla .text.h2 {
+.vanilla .text.title-2 {
+    user-select:        none;
+    cursor:             default;    
+    font-size:          var(--vanilla_FontSize-2);
+    font-weight:        var(--vanilla_FontWeight-4);
+    padding:            var(--vanilla_Spacing-3) 0;
+}
 
-    font-size:          var(--vanilla_FontSize-5);
+.vanilla .text.title-3 {
+    user-select:        none;
+    cursor:             default;    
+    font-size:          var(--vanilla_FontSize-3);
     font-weight:        var(--vanilla_FontWeight-5);
+    padding:            var(--vanilla_Spacing-4) 0;
 }
 
-.vanilla .text.h1 {
+.vanilla .text.title-4 {
+    user-select:        none;
+    cursor:             default;    
+    font-size:          var(--vanilla_FontSize-4);
+    font-weight:        var(--vanilla_FontWeight-5);
+    padding:            var(--vanilla_Spacing-4) 0;
+}
 
+.vanilla .text.title-5 {
+    user-select:        none;
+    cursor:             default;    
+    font-size:          var(--vanilla_FontSize-5);
+    font-weight:        var(--vanilla_FontWeight-6);
+    padding:            var(--vanilla_Spacing-5) 0;
+}
+
+.vanilla .text.title-6 {
+    user-select:        none;
+    cursor:             default;    
     font-size:          var(--vanilla_FontSize-6);
     font-weight:        var(--vanilla_FontWeight-6);
+    padding:            var(--vanilla_Spacing-5) 0;
 }
 
 .vanilla .text.italic { font-style: italic; }

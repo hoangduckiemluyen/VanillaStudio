@@ -1,4 +1,92 @@
 .vanilla .modal {
+    position:           fixed;
+    top:                0;
+    left:               0;
+    right:              0;
+    bottom:             0;
+    display:            flex;
+    align-items:        center;
+    justify-content:    center;
+    z-index:            var(--vanilla_ZIndex-Hidden);
+}
+
+.vanilla .modal > .overlay {
+    position:           absolute;
+    top:                0;
+    left:               0;
+    right:              0;
+    bottom:             0;
+    background-color:   var(--vanilla_Color-Overlay);
+
+}
+
+.vanilla .modal > .dialog { 
+    background-color:   var(--vanilla_Color-Background);
+    border:             var(--vanilla_Border-Default);
+    border-color:       var(--vanilla_Color-Border);
+    border-radius:      var(--vanilla_BorderRadius-Default);
+    padding:            var(--vanilla_Spacing-5);
+}
+
+/* header --------------------------------------------------------- */
+.vanilla .modal > .dialog > .header { 
+    flex-direction:     row; 
+    align-items:        center; 
+    justify-content:    space-between;
+    align-items:        center;
+    border-bottom:      var(--vanilla_Border-Default);
+    border-color:       var(--vanilla_Color-Border);
+    padding-bottom:     var(--vanilla_Spacing-5);
+    margin-bottom:      var(--vanilla_Spacing-5);
+}
+
+/* body --------------------------------------------------------- */
+.vanilla .modal > .dialog > .body { align-items: flex-start; }
+
+/* footer --------------------------------------------------------- */
+.vanilla .modal > .dialog > .footer {
+    border-top: var(--vanilla_Border-Default);
+    border-color: var(--vanilla_Color-Border);
+    padding-top: var(--vanilla_Spacing-5);
+    margin-top: var(--vanilla_Spacing-5);
+}
+
+/* message box --------------------------------------------------------- */
+.vanilla .modal > .dialog > .body > .message { 
+    display: none; 
+    flex-direction: row;
+    align-items: center;
+    align-self: center;
+}
+.vanilla .modal.message-box > .dialog > .body > .message { 
+    display: flex; 
+    padding-top: var(--vanilla_Spacing-5);
+    padding-bottom: var(--vanilla_Spacing-5);
+}
+
+.vanilla .modal.message-box > .dialog > .body > .message > .icon {
+    aspect-ratio: 1/1;
+    background-color: var(--vanilla_Color-Border);
+    margin-right: var(--vanilla_Spacing-5);
+} 
+
+
+/* padding --------------------------------------------------------- */
+.vanilla .modal.padding-1 > .dialog { padding: var(--vanilla_Spacing-1) }
+.vanilla .modal.padding-2 > .dialog { padding: var(--vanilla_Spacing-2) }
+.vanilla .modal.padding-3 > .dialog { padding: var(--vanilla_Spacing-3) }
+.vanilla .modal.padding-4 > .dialog { padding: var(--vanilla_Spacing-4) }
+.vanilla .modal.padding-5 > .dialog { padding: var(--vanilla_Spacing-5) }
+.vanilla .modal.padding-6 > .dialog { padding: var(--vanilla_Spacing-6) }
+
+/* option classes --------------------------------------------------------- */
+.vanilla .modal.actived             { z-index: var(--vanilla_ZIndex-Actived); }
+.vanilla .modal.actived > .overlay  { z-index: var(--vanilla_ZIndex-Overlay); }
+.vanilla .modal.actived > .dialog   { z-index: var(--vanilla_ZIndex-Actived); }
+
+
+
+/* .vanilla .modal {
 
     position:           fixed;
     top:                0;
@@ -21,11 +109,11 @@
 
 .vanilla .modal > .list { 
     flex:               1;
-    justify-content:    center;
+    justify-bo.body:    center;
 }
 .vanilla .modal > .list > .item {
     flex:               1; 
-    justify-content:    center; 
+    justify-bo.body:    center; 
     align-items:        center;}
 
 .vanilla .modal > .list > .item > .dialog {
@@ -44,7 +132,7 @@
 
     flex-direction:     row;
     align-items:        center;
-    justify-content:    space-between;
+    justify-bo.body:    space-between;
     border-bottom:      var(--vanilla_Border-Default);
     border-color:       var(--vanilla_Color-Border);
     padding-bottom:     var(--vanilla_Spacing-4);
@@ -62,7 +150,7 @@
 
     aspect-ratio:       1/1;
     align-items:        center;
-    justify-content:    center;
+    justify-bo.body:    center;
     user-select:        none;
     cursor:             pointer;
     color:              var(--vanilla_Color-Text);
@@ -85,7 +173,7 @@
 
     flex-direction:     row;
     align-items:        center;
-    justify-content:    end;
+    justify-bo.body:    end;
     margin-top:         var(--vanilla_Spacing-4);
     padding-top:        var(--vanilla_Spacing-4);
     border-top:         var(--vanilla_Border-Default);
@@ -106,4 +194,4 @@
 .vanilla .modal > .list > .item > .dialog.actived                   { display: flex; }
 .vanilla .modal:has(> .list > .item > .dialog.actived)              { display: flex; }
 .vanilla .modal:has(> .list > .item > .dialog.actived) > .overlay   { z-index: var(--vanilla_ZIndex-Overlay); }
-.vanilla .modal .dialog > .header > .close:hover                    { border-color: var(--vanilla_Color-Hover); }
+.vanilla .modal .dialog > .header > .close:hover                    { border-color: var(--vanilla_Color-Hover); } */
