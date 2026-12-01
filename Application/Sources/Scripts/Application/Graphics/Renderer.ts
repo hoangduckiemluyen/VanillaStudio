@@ -1,7 +1,10 @@
-import { Drawing } from "./Drawing";
-import { ContextType, type Rect }    from "./Include";
+import { Drawing }                  from "./Drawing";
+import { ContextType, type Rect }   from "./Include";
 
 const HTML_CANVAS_TAG = "canvas";
+
+const FPS : number = 30;
+const INTERVAL : number = 1000 / FPS;
 
 export class Renderer {
 
@@ -13,7 +16,7 @@ export class Renderer {
 
     constructor(canvas : HTMLCanvasElement, canvasWrapper : HTMLElement) {
 
-        // Definition
+        
         this.__Canvas               = canvas ? canvas : document.createElement(HTML_CANVAS_TAG) as HTMLCanvasElement;
         this.__CanvasWrapper        = canvasWrapper;
         this.__Context2D            = this.__Canvas.getContext(ContextType._2D) as CanvasRenderingContext2D;
@@ -38,13 +41,14 @@ export class Renderer {
 
     public renderUpdate() : void { };
 
-    private drawingLoop(timestamp : number) : void {
-        const deltaTime = timestamp - this.__LastTime;
-        this.__LastTime = timestamp;
-        console.log(timestamp)
+    private drawingLoop(now : number) : void {
+        requestAnimationFrame(this.drawingLoop.bind(this));
+
+        if (now - this.__LastTime < INTERVAL) return; 
+
+        this.__LastTime = now - ((now - this.__LastTime) % INTERVAL); 
 
         this.renderUpdate();
-        requestAnimationFrame(this.drawingLoop.bind(this));
     }
 
     private update() : void {
