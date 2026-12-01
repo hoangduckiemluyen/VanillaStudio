@@ -1,16 +1,25 @@
 .vanilla .component.toasts {
     position:           fixed;
-    top:                var(--vanilla_GutterSize);
-    right:              var(--vanilla_GutterSize);
+    top:                var(--vanilla_Spacing-5);
+    right:              var(--vanilla_Spacing-5);
     z-index:            var(--vanilla_ZIndex-Actived);
 }
 
+.vanilla .component.toasts.top-left     {
+    top:                var(--vanilla_Spacing-5);
+    left:               var(--vanilla_Spacing-5);
+}
+.vanilla .component.toasts.top-right    {
+    top:                var(--vanilla_Spacing-5);
+    right:              var(--vanilla_Spacing-5);
+}
+
 .vanilla .component.toasts > .list {
-    margin:             calc(var(--vanilla_GutterSize) / -1);
+    margin:             calc(var(--vanilla_Spacing-1) / -1);
 }
 
 .vanilla .component.toasts > .list > .item {
-    padding: var(--vanilla_GutterSize);
+    padding: var(--vanilla_Spacing-1);
 }
 
 .vanilla .component.toasts .toast {
@@ -32,7 +41,7 @@
     left:               0;
     bottom:             0;
     width:              0%;
-    transition:         width 5s linear;
+    /* transition:         width 1 linear; */
     position:           absolute;
     height:             var(--vanilla_ToastProgress-Height);
 }

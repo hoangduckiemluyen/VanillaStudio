@@ -8,6 +8,8 @@ const TABS              : NodeListOf<HTMLElement> = document.querySelectorAll(".
 const TOASTS            : NodeListOf<HTMLElement> = document.querySelectorAll(".component.toasts");
 const MODALS            : NodeListOf<HTMLElement> = document.querySelectorAll(".component.modal");
 const RADIO_BUTTONS     : NodeListOf<HTMLElement> = document.querySelectorAll(".radio-buttons");
+const RENDERER          : HTMLCanvasElement       = document.getElementById  ("__renderer__")           as HTMLCanvasElement;
+const RENDERER_WRAPPER  : HTMLCanvasElement       = document.getElementById  ("__renderer_wrapper__")   as HTMLCanvasElement;
 
 // ----- Calling functions ------------------------------------------------------------------------------------------------
 MENUS.forEach           ( element => { menu             (element); });
@@ -192,13 +194,15 @@ function toast(element : HTMLElement) : void {
         });
 
         // auto close -----------------------------------------------
-        let second : number = 3;
-         
-        for(let i = 1; i <= second; i++) {
-            setTimeout(()=>{
-                progressBar.style.width = 100 / 3 + "px";
-                console.log("ok")
-            }, 1000);
-        }
+        let seconds     : number = 5;
+
+        progressBar.style.transition    = `width ${seconds}s linear`;
+
+        setTimeout(()=>{ progressBar.style.width = "100%"; }, 0 );
+
+        setTimeout(()=>{
+            item.remove();
+        }, seconds * 1000);
     });
 }
+

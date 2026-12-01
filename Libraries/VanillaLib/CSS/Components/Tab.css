@@ -1,4 +1,4 @@
-/* .vanilla .component.tab {} */
+.vanilla .component.tab.fill { flex: 1; }
 
 .vanilla .component.tab > .header                           {
 
@@ -32,8 +32,8 @@
 
 .vanilla .component.tab > .body {
     flex:                       1;
-    padding-top:                var(--vanilla_Spacing-4);
-    padding-bottom:             var(--vanilla_Spacing-4);
+    margin-top:                var(--vanilla_Spacing-4);
+    /* padding-bottom:             var(--vanilla_Spacing-4); */
 }
 
 

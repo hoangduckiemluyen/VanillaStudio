@@ -75,13 +75,8 @@
     z-index: var(--vanilla_ZIndex-Overlay);
 }
 
-.vanilla .menu .list>.item>.button:hover {
-    border-color: var(--vanilla_Color-Hover);
-}
-
-.vanilla .menu .list:has(> .item > .button.actived) {
-    z-index: var(--vanilla_ZIndex-Actived);
-}
+.vanilla .menu .list>.item>.button:hover { border-color: var(--vanilla_Color-Hover); }
+.vanilla .menu .list:has(> .item > .button.actived) { z-index: var(--vanilla_ZIndex-Actived); }
 
 .vanilla .menu .list>.item>.button.actived {
     border-color: var(--vanilla_Color-Actived);

@@ -32,7 +32,7 @@
                                     <ul class="list">
                                         <li class="item"><button class="button">New Project</button></li>
                                         <li class="item">
-                                            <button class="button actived">Close Project</button>
+                                            <button class="button">Close Project</button>
                                             <div class="component menu sub vertical">
                                                 <ul class="list">
                                                     <li class="item"><button class="button">New Project</button></li>
@@ -157,7 +157,7 @@
                             </div>
                             <div class="wrapper fill">
                                 <!-- Begin: Panel - Center - Tab ------------------------------------------------------------------------------------- -->
-                                <div class="component tab">
+                                <div class="component tab fill">
                                     <div class="header">
                                         <button class="button actived">Design</button>
                                         <button class="button">Code</button>
@@ -165,108 +165,39 @@
                                         <button class="button">Review</button>
                                     </div>
                                     <div class="body">
-                                        <div class="wrapper">
 
-                                            <!-- Begin: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
-                                            <div id="__design__">
-                                                <div class="header row">
-                                                    <ul class="list">
-                                                        <li class="item">Size:</li>
-                                                        <li class="item"><button class="button">-</button></li>
-                                                        <li class="item l2">
-                                                            <div class="component textbox">
-                                                                <div class="overlay"></div>
-                                                                <div class="input">
-                                                                    <div class="main" contenteditable="false" id="input_1">100%</div>
-                                                                </div>
-                                                                <input type="text" name="" class="data" id="">
-                                                            </div>
-                                                        </li>
-                                                        <li class="item"><button class="button">+</button></li>
-                                                        <li class="item">
-                                                            <div class="seperator"></div>
-                                                        </li>
-                                                        <li class="item">Editor:</li>
-                                                        <li class="item"><button class="button">n</button></li>
-                                                        <li class="item"><button class="button">e</button></li>
-                                                        <li class="item"><button class="button">d</button></li>
-                                                        <li class="item"><button class="button">r</button></li>
-                                                    </ul>
-                                                </div>
-                                                <div class="body">
-                                                    <div class="content">
-                                                        <div class="block">
-                                                            <p class="title">container</p>
-                                                            <div class="block">
-                                                                <p class="title">sub container ssssssssssssssssssssssssssssssssss</p>
-                                                                <div class="block">
-                                                                    <p class="title">item 1</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 2</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 3</p>
-                                                                </div>
-                                                            </div>
-                                                            <div class="block">
-                                                                <p class="title">sub container ssssssssssssssssssssssssssssssssss</p>
-                                                                <div class="block">
-                                                                    <p class="title">item 1</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 2</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 3</p>
-                                                                </div>
-                                                            </div>
-                                                            <div class="block">
-                                                                <p class="title">sub container ssssssssssssssssssssssssssssssssss</p>
-                                                                <div class="block">
-                                                                    <p class="title">item 1</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 2</p>
-                                                                </div>
-                                                                <div class="block">
-                                                                    <p class="title">item 3</p>
-                                                                </div>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <!-- End: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
+                                        <!-- Begin: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
+                                        <div class="wrapper" id="__renderer_wrapper__">
+
+                                            <canvas class="component renderer fill" id="__renderer__"></canvas>
 
                                         </div>
+                                        <!-- End: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
+                                        
+                                        <!-- Begin: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
                                         <div class="wrapper">
-
-                                            <!-- Begin: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
                                             <div id="__code__">
 
                                             </div>
-                                            <!-- End: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
-
                                         </div>
+                                        <!-- End: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
+                                        
+                                        <!-- Begin: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
                                         <div class="wrapper">
-
-                                            <!-- Begin: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
                                             <div id="__diagram__">
 
                                             </div>
-                                            <!-- End: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
-
                                         </div>
+                                        <!-- End: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
+
+                                        <!-- Begin: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
                                         <div class="wrapper">
 
-                                            <!-- Begin: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
                                             <div id="__review__">
 
                                             </div>
-                                            <!-- End: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
-
                                         </div>
+                                        <!-- End: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
                                     </div>
                                 </div>
                                 <!-- End: Panel - Center - Tab ------------------------------------------------------------------------------------- -->
@@ -442,10 +373,35 @@
             </div>
             <!-- End: Panel ---------------------------------------------------------------------------------------------------- -->
         </div>
-        
+
+        <!-- Begin: Modals ----------------------------------------------------------------------------------------------------- -->
+        <div class="component modal  message-box">
+            <div class="overlay"></div>
+            <div class="dialog l3 m6 s12">
+                <div class="header">
+                    <h2 class="text title-2">Save Project</h2>
+                    <button class="button square normal cancel">X</button>
+                </div>
+                <div class="body">
+                    <div class="message">
+                        <div class="icon l4"></div>
+                        <h2 class="text title-2">Do you want to save the changes you made to this file?</h2>
+                    </div>
+                    <p class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.</p>
+                </div>
+                <div class="footer container horizontal x-end gutter-1">
+                    <ul class="list">
+                        <li class="item"><button class="button normal yes">Save</button></li>
+                        <li class="item"><button class="button normal no">Don't Save</button></li>
+                        <li class="item"><button class="button normal cancel">Cancel</button></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!-- End: Modals ------------------------------------------------------------------------------------------------------- -->
 
         <!-- Begin: Toast ---------------------------------------------------------------------------------------------------- -->
-        <div class="component toasts top-right l2">
+        <!-- <div class="component toasts top-right l2">
             <ul class="list">
                 <li class="item">
                     <div class="toast completed">
@@ -480,37 +436,18 @@
                     </div>
                 </li>
             </ul>
-        </div>
+        </div> -->
         <!-- End: Toast ---------------------------------------------------------------------------------------------------- -->
 
-
-
-        <!-- Begin: Modals ----------------------------------------------------------------------------------------------------- -->
-        <div class="component modal actived message-box">
-            <div class="overlay"></div>
-            <div class="dialog l3 m6 s12">
-                <div class="header">
-                    <h2 class="text title-2">Save Project</h2>
-                    <button class="button square normal cancel">X</button>
-                </div>
-                <div class="body">
-                    <div class="message">
-                        <div class="icon l4"></div>
-                        <h2 class="text title-2">Do you want to save the changes you made to this file?</h2>
-                    </div>
-                    <p class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.</p>
-                </div>
-                <div class="footer container horizontal x-end gutter-1">
-                    <ul class="list">
-                        <li class="item"><button class="button normal yes">Save</button></li>
-                        <li class="item"><button class="button normal no">Don't Save</button></li>
-                        <li class="item"><button class="button normal cancel">Cancel</button></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <!-- End: Modals ------------------------------------------------------------------------------------------------------- -->
-
+        <!-- Begin: Context menu ------------------------------------------------------------------------------------------------------- -->
+        <!-- <div class="component contextmenu">
+            <ul class="list">
+                <li class="item"><button class="button">move</button></li>
+                <li class="item"><button class="button">edit</button></li>
+                <li class="item"><button class="button">delete</button></li>
+            </ul>
+        </div> -->
+        <!-- End: Context menu ------------------------------------------------------------------------------------------------------- -->
         
     </div>
 

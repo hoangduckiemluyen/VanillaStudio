@@ -1,1 +1,1 @@
-import * as Control from "./Scripts/Controls"
+import "./Scripts/BaseProcess"
