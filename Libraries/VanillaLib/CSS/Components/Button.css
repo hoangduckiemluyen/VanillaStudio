@@ -11,6 +11,11 @@
     padding:            var(--vanilla_Spacing-2) var(--vanilla_Spacing-4);
 }
 
+.vanilla .button.small {
+    font-size: var(--vanilla_FontSize-Default);
+    padding:            var(--vanilla_Spacing-1) var(--vanilla_Spacing-2);
+}
+
 
 /* --- Button - Color ------------------------------------------------------- */
 

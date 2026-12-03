@@ -1,7 +1,7 @@
 /* --- General -------------------------------------------------------------- */
 .vanilla .container                                                                     { flex-wrap: nowrap; }
 
-/* --- General -------------------------------------------------------------- */
+/* --- General -------------------------------------------------------------- */                                       
 .vanilla .container.horizontal                                                          { flex-direction: row; }
 .vanilla .container.vertical                                                            { flex-direction: column; }
 
@@ -9,6 +9,7 @@
 .vanilla .container.horizontal.x-center                                                 { justify-content: center;}
 .vanilla .container.horizontal.x-end                                                    { justify-content: end;}
 .vanilla .container.horizontal.x-stretch                    > *                         { flex: 1;} /* loi bi keo dai content*/
+.vanilla .container.horizontal.x-space-between                                          { justify-content: space-between; } /* loi bi keo dai content*/
 .vanilla .container.horizontal.y-start                                                  { align-items: start;}
 .vanilla .container.horizontal.y-center                                                 { align-items: center;}
 .vanilla .container.horizontal.y-end                                                    { align-items: end;}
@@ -54,7 +55,7 @@
 .vanilla .container:has(> .list).vertical.wrap.scroll       > .list                         { overflow-x: auto; }
 .vanilla .container:has(> .list).horizontal.scroll          > .list                         { overflow-x: auto; }
 .vanilla .container:has(> .list).vertical.scroll            > .list                         { overflow-y: auto; }
-.vanilla .container:has(> .list)                            > .list  > .item                {flex-shrink: 0;}
+.vanilla .container:has(> .list)                            > .list  > .item                { flex-shrink: 0; }
 
 /* --- Fill ---------------------------------------------------------- */
 .vanilla .container.fill                                                                    { flex: 1 }
@@ -63,6 +64,60 @@
 .vanilla .container:has(> .list).vertical                   > .list         > .item.fill    { flex: 1; }
 .vanilla .container:has(> .wrapper)                         > .wrapper.fill                 { flex: 1; }
 
+/* --- Seperator ---------------------------------------------------------- */
+/* .vanilla .container             .seperator  { 
+    width: 80%; 
+    height: 1px; 
+    align-self: center; 
+    margin-top: var(--vanilla_Spacing-5);
+    margin-bottom: var(--vanilla_Spacing-5);
+}
+
+.vanilla .container.horizontal > .seperator,
+.vanilla .container.horizontal > .list > .seperator  {
+    width: 1px; 
+    height: 80%; 
+    align-self: center; 
+    margin-top: var(--vanilla_Spacing-5);
+    margin-bottom: var(--vanilla_Spacing-5);
+    flex-shrink: 0;
+    min-width: 0;
+} 
+
+.vanilla .container.vertical    .seperator  {
+    width: 80%; 
+    height: 1px; 
+    align-self: center; 
+    margin-left: var(--vanilla_Spacing-5);
+    margin-right: var(--vanilla_Spacing-5);
+}     */
+
+.vanilla .container.horizontal  > .seperator,
+.vanilla .container.horizontal > .list > .seperator {
+    width: 1px;
+    height: 20px;
+    align-self: center;
+    margin-left: var(--vanilla_Spacing-5);
+    margin-right: var(--vanilla_Spacing-5);
+    background-color: var(--vanilla_Color-Border);
+}
+
+.vanilla .container.vertical    > .seperator,
+.vanilla .container.vertical   > .list > .seperator {
+    width: 80%;
+    height: 1px;
+    align-self: center;
+    margin-top: var(--vanilla_Spacing-5);
+    margin-bottom: var(--vanilla_Spacing-5);
+}
+
+.vanilla .container.horizontal > .list > .seperator {
+
+}
+
+.vanilla .container.vertical   > .list > .seperator {
+    
+}
 /* --- Gutter ---------------------------------------------------------- */
 .vanilla .container                                                                         { --vanilla_Spacing-Gutter: 0px }
 .vanilla .container.gutter-1                                                                { --vanilla_Spacing-Gutter: var(--vanilla_Spacing-1); }

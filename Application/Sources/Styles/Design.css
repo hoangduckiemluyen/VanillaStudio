@@ -1,0 +1,32 @@
+#__design__ {
+    flex:           1;
+    border:         var(--vanilla_Border-Default);
+    border-color:   var(--vanilla_Color-Border);
+    border-radius:  var(--vanilla_BorderRadius-Default);
+    padding:        var(--vanilla_Spacing-1);
+
+    --vanilla_BlockColor-1: rgb(202, 86, 57);
+    --vanilla_BlockColor-2: rgb(202, 156, 57);
+    --vanilla_BlockColor-3: rgb(187, 202, 57);
+    --vanilla_BlockColor-4: rgb(110, 202, 57);
+    --vanilla_BlockColor-5: rgb(57, 202, 146);
+    --vanilla_BlockColor-6: rgb(57, 161, 202);
+    --vanilla_BlockColor-7: rgb(57, 103, 202);
+    --vanilla_BlockColor-8: rgb(79, 57, 202);
+    --vanilla_BlockColor-9: rgb(149, 57, 202);
+    --vanilla_BlockColor-10: rgb(202, 57, 146);
+}
+
+#__design__ .block {
+    --BlockColor:   var(--vanilla_BlockColor-1);
+
+    border:         2px solid transparent;
+    border-color:   var(--BlockColor);
+    border-radius:  var(--vanilla_BorderRadius-Default);
+    padding:        var(--vanilla_Spacing-1);
+    /* background-color: var(--BlockColor); */
+}
+
+#__design__ .block::before {
+    content: "sss";
+}

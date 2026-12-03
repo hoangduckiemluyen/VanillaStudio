@@ -1,5 +1,7 @@
 @import "../../../Libraries/VanillaLib/VanillaLib.css";
 
+@import "./Design.css";
+
 #__vanilla_studio__ {
     display: flex;
     width:      100vw;
@@ -9,3 +11,6 @@
     padding:    var(--vanilla_Spacing-1);
 }
 
+.dragging-file {
+
+}

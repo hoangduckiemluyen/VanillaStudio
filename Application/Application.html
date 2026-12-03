@@ -14,50 +14,90 @@
 </head>
 
 <body>
-    <div id="__vanilla_studio__" class="vanilla theme-dark">
+    <div id="__vanilla_studio__" class="vanilla theme-light">
 
         <div class="container fill vertical gutter-1">
 
             <!-- Begin: Header ----------------------------------------------------------------------------------------------------- -->
             <div class="wrapper">
-                <div class="container horizontal border radius">
+                <div class="container horizontal gutter-2 x-space-between">
 
                     <!-- Begin: Header - Menu -------------------------------------------------------------------------------------- -->
-                    <div class="component menu horizontal">
-                        <div class="overlay"></div>
-                        <ul class="list">
-                            <li class="item">
-                                <button class="button">File</button>
-                                <div class="component menu sub vertical">
-                                    <ul class="list">
-                                        <li class="item"><button class="button">New Project</button></li>
-                                        <li class="item">
-                                            <button class="button">Close Project</button>
-                                            <div class="component menu sub vertical">
-                                                <ul class="list">
-                                                    <li class="item"><button class="button">New Project</button></li>
-                                                    <li class="item"><button class="button">Close Project</button></li>
-                                                    <li class="item"><button class="button">Add File</button></li>
-                                                    <li class="item"><button class="button">Save</button></li>
-                                                    <li class="item"><button class="button">Exit</button></li>
-                                                </ul>
-                                            </div>
-                                        </li>
-                                        <li class="item"><button class="button">Add File</button></li>
-                                        <li class="item"><button class="button">Save</button></li>
-                                        <li class="item"><button class="button">Exit</button></li>
-                                    </ul>
-                                </div>
-                            </li>
-                            <li class="item"><button class="button">Export</button></li>
-                            <li class="item"><button class="button">About</button></li>
-                        </ul>
+                    <div class="wrapper">
+                        <div class="component menu horizontal">
+                            <div class="overlay"></div>
+                            <ul class="list">
+                                <li class="item">
+                                    <button class="button">File</button>
+                                    <div class="component menu sub vertical">
+                                        <ul class="list">
+                                            <li class="item"><button class="button">New Project</button></li>
+                                            <li class="item">
+                                                <button class="button">Close Project</button>
+                                                <div class="component menu sub vertical">
+                                                    <ul class="list">
+                                                        <li class="item"><button class="button">New Project</button></li>
+                                                        <li class="item"><button class="button">Close Project</button></li>
+                                                        <li class="item"><button class="button">Add File</button></li>
+                                                        <li class="item"><button class="button">Save</button></li>
+                                                        <li class="item"><button class="button">Exit</button></li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="item"><button class="button">Add File</button></li>
+                                            <li class="item"><button class="button">Save</button></li>
+                                            <li class="item"><button class="button">Exit</button></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="item"><button class="button">Export</button></li>
+                                <li class="item"><button class="button">About</button></li>
+                            </ul>
+                        </div>
                     </div>
                     <!-- End: Header - Menu -------------------------------------------------------------------------------------- -->
+                   
+                    <!-- Begin: Header - toolbar -------------------------------------------------------------------------------------- -->
+                    <div class="wrapper">
+                        <div class="container fill horizontal y-center gutter-2">
+                            <ul class="list">
+                                <li class="item">Editor Mode: </li>
+                                <li class="item"><button class="button normal small">Design</button></li>
+                                <li class="item"><button class="button normal small">Code</button></li>
+                                <li class="item"><button class="button normal small">Review</button></li>
+
+                                <div class="seperator"></div>
+
+                                <li class="item">Page Size: </li>
+                                <li class="item"><button class="button normal square">s</button></li>
+                                <li class="item"><p class="text">100%</p></li>
+                                <li class="item"><button class="button normal square">s</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End: Header - toolbar -------------------------------------------------------------------------------------- -->
+
+                    <!-- Begin: Header - Navigation -------------------------------------------------------------------------------------- -->
+                    <div class="wrapper">
+                        <div class="container fill horizontal y-center gutter-2">
+                            <ul class="list">
+                                <li class="item"><button class="button normal square">_</button></li>
+                                <li class="item"><button class="button normal square">o</button></li>
+                                <li class="item"><button class="button normal square">x</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- End: Header - Navigation -------------------------------------------------------------------------------------- -->
 
                 </div>
             </div>
             <!-- End: Header ----------------------------------------------------------------------------------------------------- -->
+
+            <!-- Begin: Toolbar ----------------------------------------------------------------------------------------------------- -->
+            <div class="wrapper">
+                
+            </div>
+            <!-- End: Toolbar ----------------------------------------------------------------------------------------------------- -->
 
             <!-- Begin: Panel ---------------------------------------------------------------------------------------------------- -->
             <div class="wrapper fill">
@@ -151,115 +191,23 @@
 
                     <!-- Begin: Panel - Center ------------------------------------------------------------------------------------- -->
                     <div class="wrapper l8">
-                        <div class="container fill border radius padding-2 gutter-1">
+                        <div class="container fill border radius padding-2">
                             <div class="wrapper">
-                                <h2 class="text title-1">Landing Page.vsd</h2>
+                                <h2 class="text title-1">Landing Page</h2>
                             </div>
                             <div class="wrapper fill">
-                                <!-- Begin: Panel - Center - Tab ------------------------------------------------------------------------------------- -->
-                                <div class="component tab fill">
-                                    <div class="header">
-                                        <button class="button actived">Design</button>
-                                        <button class="button">Code</button>
-                                        <button class="button">Diagram</button>
-                                        <button class="button">Review</button>
-                                    </div>
-                                    <div class="body">
-
-                                        <!-- Begin: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
-                                        <div class="wrapper" id="__renderer_wrapper__">
-
-                                            <canvas class="component renderer fill" id="__renderer__" width="800" height="800"></canvas>
-
+                                
+                                <div id="__design__">
+                                    <div class="block component menu horizontal">
+                                        <div class="list">
+                                            <div class="item"><button class="button normal">s</button></div>
+                                            <div class="item"><button class="button normal">s</button></div>
+                                            <div class="item"><button class="button normal">s</button></div>
                                         </div>
-                                        <!-- End: Panel - Center - Tab - design ------------------------------------------------------------------------------------- -->
-                                        
-                                        <!-- Begin: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
-                                        <div class="wrapper">
-                                            <div id="__code__">
-
-                                            </div>
-                                        </div>
-                                        <!-- End: Panel - Center - Tab - Code ------------------------------------------------------------------------------------- -->
-                                        
-                                        <!-- Begin: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
-                                        <div class="wrapper">
-                                                
-<canvas id="glcanvas" width="800" height="800"></canvas>
-
-  <script style="display: none;">
-    const canvas = document.getElementById("glcanvas");
-    const gl = canvas.getContext("webgl");
-
-    // 1. Vertex Shader: xác định vị trí từng đỉnh
-    const vsSource = `
-      attribute vec2 a_position;
-      void main() {
-        gl_Position = vec4(a_position, 0.0, 1.0);
-      }
-    `;
-
-    // 2. Fragment Shader: tô màu cho từng pixel bên trong hình
-    const fsSource = `
-      precision mediump float;
-      void main() {
-        gl_FragColor = vec4(1.0, 0.2, 0.3, 1.0); // Màu đỏ hồng (R, G, B, Alpha)
-      }
-    `;
-
-    // Hàm hỗ trợ biên dịch shader trên GPU
-    function createShader(gl, type, source) {
-      const shader = gl.createShader(type);
-      gl.shaderSource(shader, source);
-      gl.compileShader(shader);
-      return shader;
-    }
-
-    // 3. Tạo chương trình shader (Program) và liên kết
-    const program = gl.createProgram();
-    gl.attachShader(program, createShader(gl, gl.VERTEX_SHADER, vsSource));
-    gl.attachShader(program, createShader(gl, gl.FRAGMENT_SHADER, fsSource));
-    gl.linkProgram(program);
-    gl.useProgram(program);
-
-    // 4. Dữ liệu 3 đỉnh của tam giác (hệ tọa độ chuẩn WebGL từ -1 đến 1)
-    const vertices = new Float32Array([
-       0.0,  0.6,  // Đỉnh trên
-      -0.6, -0.6,  // Đỉnh dưới trái
-       0.6, -0.6   // Đỉnh dưới phải
-    ]);
-
-    // Nạp dữ liệu vào Buffer của GPU
-    const buffer = gl.createBuffer();
-    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
-    gl.bufferData(gl.ARRAY_BUFFER, vertices, gl.STATIC_DRAW);
-
-    // Nối dữ liệu Buffer với biến a_position trong Vertex Shader
-    const posLocation = gl.getAttribLocation(program, "a_position");
-    gl.enableVertexAttribArray(posLocation);
-    gl.vertexAttribPointer(posLocation, 2, gl.FLOAT, false, 0, 0);
-
-    // 5. Xóa nền và vẽ tam giác
-    gl.clearColor(0.95, 0.95, 0.95, 1.0);
-    gl.clear(gl.COLOR_BUFFER_BIT);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
-  </script>
-                                        </div>
-                                        <!-- End: Panel - Center - Tab - Diagram ------------------------------------------------------------------------------------- -->
-
-                                        <!-- Begin: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
-                                        <div class="wrapper">
-
-                                            <div id="__review__">
-
-                                            </div>
-                                        </div>
-                                        <!-- End: Panel - Center - Tab - Review ------------------------------------------------------------------------------------- -->
                                     </div>
                                 </div>
-                                <!-- End: Panel - Center - Tab ------------------------------------------------------------------------------------- -->
-                            </div>
 
+                            </div>
                         </div>
                     </div>
                     <!-- End: Panel - Center ------------------------------------------------------------------------------------- -->

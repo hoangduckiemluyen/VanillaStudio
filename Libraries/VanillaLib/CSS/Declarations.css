@@ -57,7 +57,7 @@
     --vanilla_BoxShadow-Default: 0 0 5px var(--vanilla_Color-Background);
     --vanilla_TextShadow-Default: 0 0 5px var(--vanilla_Color-Background);
     --vanilla_Border-Default: 1px solid transparent;
-    --vanilla_BorderRadius-Default: 8px;
+    --vanilla_BorderRadius-Default: 4px;
     --vanilla_BorderRadius-Max: 100px;
     --vanilla_Scrollbar-Width: 3px;
     --vanilla_ZIndex-Defaut: 0;
