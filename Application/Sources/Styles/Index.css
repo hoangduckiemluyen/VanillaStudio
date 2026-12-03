@@ -11,6 +11,15 @@
     padding:    var(--vanilla_Spacing-1);
 }
 
-.dragging-file {
+.dragging-copied {
+    position: fixed;
+    display: none;
+    border: 3px solid var(--vanilla_Color-Border);
+    border-radius: var(--vanilla_BorderRadius-Default);
+    z-index: var(--vanilla_ZIndex-Hidden);
+}
 
+.dragging-copied.actived {
+    display: flex; 
+    z-index: var(--vanilla_ZIndex-Actived);
 }

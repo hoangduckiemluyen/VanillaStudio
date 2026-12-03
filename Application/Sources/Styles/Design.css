@@ -17,7 +17,7 @@
     --vanilla_BlockColor-10: rgb(202, 57, 146);
 }
 
-#__design__ .block {
+#__design__ .design-block {
     --BlockColor:   var(--vanilla_BlockColor-1);
 
     border:         2px solid transparent;
@@ -27,6 +27,8 @@
     /* background-color: var(--BlockColor); */
 }
 
-#__design__ .block::before {
-    content: "sss";
+#__design__ .design-block::before {
+    content:        attr(block-name);
+    font-family:    var(--vanilla_FontFamily);
+    font-size:      12px;
 }
