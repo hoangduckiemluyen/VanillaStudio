@@ -5,30 +5,51 @@
     border-radius:  var(--vanilla_BorderRadius-Default);
     padding:        var(--vanilla_Spacing-1);
 
-    --vanilla_BlockColor-1: rgb(202, 86, 57);
-    --vanilla_BlockColor-2: rgb(202, 156, 57);
-    --vanilla_BlockColor-3: rgb(187, 202, 57);
-    --vanilla_BlockColor-4: rgb(110, 202, 57);
-    --vanilla_BlockColor-5: rgb(57, 202, 146);
-    --vanilla_BlockColor-6: rgb(57, 161, 202);
-    --vanilla_BlockColor-7: rgb(57, 103, 202);
-    --vanilla_BlockColor-8: rgb(79, 57, 202);
-    --vanilla_BlockColor-9: rgb(149, 57, 202);
-    --vanilla_BlockColor-10: rgb(202, 57, 146);
+    --vanilla_DesignComponent-Color-1: rgb(202, 86, 57);
+    --vanilla_DesignComponent-Color-2: rgb(202, 156, 57);
+    --vanilla_DesignComponent-Color-3: rgb(187, 202, 57);
+    --vanilla_DesignComponent-Color-4: rgb(110, 202, 57);
+    --vanilla_DesignComponent-Color-5: rgb(57, 202, 146);
+    --vanilla_DesignComponent-Color-6: rgb(57, 161, 202);
+    --vanilla_DesignComponent-Color-7: rgb(57, 103, 202);
+    --vanilla_DesignComponent-Color-8: rgb(79, 57, 202);
+    --vanilla_DesignComponent-Color-9: rgb(149, 57, 202);
+    --vanilla_DesignComponent-Color-10: rgb(202, 57, 146);
 }
 
-#__design__ .design-block {
-    --BlockColor:   var(--vanilla_BlockColor-1);
-
-    border:         2px solid transparent;
-    border-color:   var(--BlockColor);
-    border-radius:  var(--vanilla_BorderRadius-Default);
-    padding:        var(--vanilla_Spacing-1);
-    /* background-color: var(--BlockColor); */
+#__design__ .component {
+    --designComponent_Color:   var(--vanilla_DesignComponent-Color-1);
+    position:           relative;
+    border:             2px solid transparent;
+    border-color:       var(--designComponent_Color);
+    border-radius:      var(--vanilla_BorderRadius-Default);
+    padding:            var(--vanilla_Spacing-1);
+    padding-top:        0;
+    margin:             var(--vanilla_Spacing-1);
 }
 
-#__design__ .design-block::before {
-    content:        attr(block-name);
-    font-family:    var(--vanilla_FontFamily);
-    font-size:      12px;
+
+#__design__ .component::before {
+    content:            attr(block-name);
+    font-size:          12px;
+    color:              white;
+    padding:            var(--vanilla_Spacing-1) var(--vanilla_Spacing-2);
+    font-family:        var(--vanilla_FontFamily);
+    background-color:   var(--designComponent_Color);
+    text-shadow:        0 0 5px black;
+    margin-bottom:      var(--vanilla_Spacing-1);
+    margin-left:        calc(var(--vanilla_Spacing-1) * -1);
+    margin-right:       calc(var(--vanilla_Spacing-1) * -1);
 }
+
+/* #__design__ .component .list { align-items: center;} */
+
+#__design__ .component > .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-2); }
+#__design__ .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-3); }
+#__design__ .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-4); }
+#__design__ .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-5); }
+#__design__ .component .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-6); }
+#__design__ .component .component .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-7); }
+#__design__ .component .component .component .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-8); }
+#__design__ .component .component .component .component .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-9); }
+#__design__ .component .component .component .component .component .component .component .component .component .component { --designComponent_Color: var(--vanilla_DesignComponent-Color-10); }
