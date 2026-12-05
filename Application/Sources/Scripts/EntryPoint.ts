@@ -1,4 +1,4 @@
 
-import { entryPoint } from "./Application/Processing";
+import { entryPoint } from "./Application/Main";
 
 entryPoint();

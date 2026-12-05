@@ -1,3 +1,5 @@
+import { HandleEvent } from "./HandleEvent";
+
 import { ComponentBox } from "./Panel/ComponentBox";
 
 
@@ -19,6 +21,5 @@ export class Panel {
 
     public process() : void {
         
-        // document.addEventListener("click") 
     }
 }
